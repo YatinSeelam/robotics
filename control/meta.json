@@ -1,3 +1,4 @@
 {
-  "ackermann_pole_placement": "Pole Placement with Ackermann's Formula"
+  "ackermann_pole_placement": "Pole Placement with Ackermann's Formula",
+  "iterative_learning_control": "Iterative Learning Control for Repeated Tasks"
 }

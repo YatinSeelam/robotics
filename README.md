@@ -26,6 +26,7 @@ cd kinematics && python3 -m unittest
 ### Control
 
 - [Pole Placement with Ackermann's Formula](control/ackermann_pole_placement.py)
+- [Iterative Learning Control for Repeated Tasks](control/iterative_learning_control.py)
 
 ### Dynamics
 
