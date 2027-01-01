@@ -61,6 +61,7 @@ cd kinematics && python3 -m unittest
 ### Perception
 
 - [Adaptive Breakpoint Detector for 2D Range Scans](perception/adaptive_breakpoint_detector.py)
+- [Kåsa Algebraic Circle Fit for Range Points](perception/kasa_circle_fit.py)
 
 ### Rotations
 

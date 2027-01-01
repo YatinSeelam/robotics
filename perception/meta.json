@@ -1,3 +1,4 @@
 {
-  "adaptive_breakpoint_detector": "Adaptive Breakpoint Detector for 2D Range Scans"
+  "adaptive_breakpoint_detector": "Adaptive Breakpoint Detector for 2D Range Scans",
+  "kasa_circle_fit": "K\u00e5sa Algebraic Circle Fit for Range Points"
 }
