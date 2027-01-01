@@ -34,6 +34,10 @@ cd kinematics && python3 -m unittest
 
 - [Exact Differential-Drive Odometry](kinematics/diff_drive_odometry.py)
 
+### Localization
+
+- [Range-Only Trilateration with Gauss-Newton](localization/range_trilateration.py)
+
 ### Manipulation
 
 - [Planar Force Closure Test for Frictional Grasps](manipulation/planar_force_closure.py)
