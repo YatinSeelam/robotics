@@ -22,6 +22,10 @@ cd kinematics && python3 -m unittest
 
 - [Exact Differential-Drive Odometry](kinematics/diff_drive_odometry.py)
 
+### Mapping
+
+- [Log-Odds Occupancy Grid Mapping](mapping/occupancy_grid_mapping.py)
+
 ### Motion planning
 
 - [Wavefront Grid Planner](motion_planning/wavefront_planner.py)
