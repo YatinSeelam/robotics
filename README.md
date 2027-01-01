@@ -14,6 +14,10 @@ cd kinematics && python3 -m unittest
 
 <!-- index:start -->
 
+### Actuators
+
+- [Gear Backlash Model and Inverse Compensation](actuators/gear_backlash_compensation.py)
+
 ### Control
 
 - [Pole Placement with Ackermann's Formula](control/ackermann_pole_placement.py)
