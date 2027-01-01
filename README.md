@@ -18,6 +18,10 @@ cd kinematics && python3 -m unittest
 
 - [Gear Backlash Model and Inverse Compensation](actuators/gear_backlash_compensation.py)
 
+### Collision checking
+
+- [Conservative Advancement for a Moving Rod](collision_checking/conservative_advancement.py)
+
 ### Control
 
 - [Pole Placement with Ackermann's Formula](control/ackermann_pole_placement.py)
