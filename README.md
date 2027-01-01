@@ -22,6 +22,10 @@ cd kinematics && python3 -m unittest
 
 - [Pole Placement with Ackermann's Formula](control/ackermann_pole_placement.py)
 
+### Dynamics
+
+- [Rigid Body Tumbling with Euler's Equations](dynamics/rigid_body_tumbling.py)
+
 ### Kinematics
 
 - [Exact Differential-Drive Odometry](kinematics/diff_drive_odometry.py)
