@@ -34,6 +34,10 @@ cd kinematics && python3 -m unittest
 
 - [Exact Differential-Drive Odometry](kinematics/diff_drive_odometry.py)
 
+### Manipulation
+
+- [Planar Force Closure Test for Frictional Grasps](manipulation/planar_force_closure.py)
+
 ### Mapping
 
 - [Log-Odds Occupancy Grid Mapping](mapping/occupancy_grid_mapping.py)
