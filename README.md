@@ -21,6 +21,7 @@ cd kinematics && python3 -m unittest
 ### Collision checking
 
 - [Conservative Advancement for a Moving Rod](collision_checking/conservative_advancement.py)
+- [Separating Axis Test for Convex Polygons](collision_checking/separating_axis_polygons.py)
 
 ### Control
 
