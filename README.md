@@ -18,6 +18,10 @@ cd kinematics && python3 -m unittest
 
 - [Pole Placement with Ackermann's Formula](control/ackermann_pole_placement.py)
 
+### Kinematics
+
+- [Exact Differential-Drive Odometry](kinematics/diff_drive_odometry.py)
+
 ### Motion planning
 
 - [Wavefront Grid Planner](motion_planning/wavefront_planner.py)
