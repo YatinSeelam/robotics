@@ -22,4 +22,8 @@ cd kinematics && python3 -m unittest
 
 - [Wavefront Grid Planner](motion_planning/wavefront_planner.py)
 
+### Perception
+
+- [Adaptive Breakpoint Detector for 2D Range Scans](perception/adaptive_breakpoint_detector.py)
+
 <!-- index:end -->
