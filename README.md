@@ -26,6 +26,10 @@ cd kinematics && python3 -m unittest
 
 - [Log-Odds Occupancy Grid Mapping](mapping/occupancy_grid_mapping.py)
 
+### Mobile robots
+
+- [Pure Pursuit Path Following](mobile_robots/pure_pursuit.py)
+
 ### Motion planning
 
 - [Wavefront Grid Planner](motion_planning/wavefront_planner.py)
