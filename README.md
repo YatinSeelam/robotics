@@ -38,6 +38,10 @@ cd kinematics && python3 -m unittest
 
 - [Adaptive Breakpoint Detector for 2D Range Scans](perception/adaptive_breakpoint_detector.py)
 
+### Signal filtering
+
+- [One Euro Filter: Speed-Adaptive Low-Pass Smoothing](signal_filtering/one_euro_filter.py)
+
 ### Trajectories
 
 - [Trapezoidal Velocity Profile](trajectories/trapezoidal_velocity_profile.py)
