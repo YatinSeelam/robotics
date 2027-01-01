@@ -30,6 +30,10 @@ cd kinematics && python3 -m unittest
 
 - [Wavefront Grid Planner](motion_planning/wavefront_planner.py)
 
+### Optimization
+
+- [Levenberg-Marquardt Range-Based Position Fix](optimization/levenberg_marquardt_trilateration.py)
+
 ### Perception
 
 - [Adaptive Breakpoint Detector for 2D Range Scans](perception/adaptive_breakpoint_detector.py)
