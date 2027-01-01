@@ -1,0 +1,16 @@
+# robotics
+
+Small robotics building blocks in plain Python: kinematics, control, planning, estimation and more. Each module is one idea, explained in its docstring, with tests. Standard library only.
+
+New modules are added daily by an automated job. The code is written with Claude and has to pass its tests before it is published.
+
+## Run the tests
+
+```sh
+cd kinematics && python3 -m unittest
+```
+
+## Modules
+
+<!-- index:start -->
+<!-- index:end -->
