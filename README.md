@@ -13,4 +13,9 @@ cd kinematics && python3 -m unittest
 ## Modules
 
 <!-- index:start -->
+
+### Control
+
+- [Pole Placement with Ackermann's Formula](control/ackermann_pole_placement.py)
+
 <!-- index:end -->
