@@ -50,6 +50,10 @@ cd kinematics && python3 -m unittest
 
 - [One Euro Filter: Speed-Adaptive Low-Pass Smoothing](signal_filtering/one_euro_filter.py)
 
+### State estimation
+
+- [Histogram (Discrete Bayes) Filter for Corridor Localization](state_estimation/histogram_localization.py)
+
 ### Trajectories
 
 - [Trapezoidal Velocity Profile](trajectories/trapezoidal_velocity_profile.py)
