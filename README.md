@@ -30,4 +30,8 @@ cd kinematics && python3 -m unittest
 
 - [Adaptive Breakpoint Detector for 2D Range Scans](perception/adaptive_breakpoint_detector.py)
 
+### Trajectories
+
+- [Trapezoidal Velocity Profile](trajectories/trapezoidal_velocity_profile.py)
+
 <!-- index:end -->
