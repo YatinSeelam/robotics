@@ -1,3 +1,4 @@
 {
-  "pure_pursuit": "Pure Pursuit Path Following"
+  "pure_pursuit": "Pure Pursuit Path Following",
+  "differential_drive_odometry": "Differential Drive Odometry with Exact Arc Integration"
 }

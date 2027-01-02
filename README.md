@@ -52,6 +52,7 @@ cd kinematics && python3 -m unittest
 ### Mobile robots
 
 - [Pure Pursuit Path Following](mobile_robots/pure_pursuit.py)
+- [Differential Drive Odometry with Exact Arc Integration](mobile_robots/differential_drive_odometry.py)
 
 ### Motion planning
 
