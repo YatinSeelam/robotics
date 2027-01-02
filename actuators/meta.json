@@ -1,3 +1,4 @@
 {
-  "gear_backlash_compensation": "Gear Backlash Model and Inverse Compensation"
+  "gear_backlash_compensation": "Gear Backlash Model and Inverse Compensation",
+  "winding_thermal_model": "Motor Winding Thermal Model and Overload Time Limit"
 }

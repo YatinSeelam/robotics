@@ -17,6 +17,7 @@ cd kinematics && python3 -m unittest
 ### Actuators
 
 - [Gear Backlash Model and Inverse Compensation](actuators/gear_backlash_compensation.py)
+- [Motor Winding Thermal Model and Overload Time Limit](actuators/winding_thermal_model.py)
 
 ### Collision checking
 
